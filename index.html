@@ -1,0 +1,1998 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Conversation Verb Starter Kit | YOU EN ESPAÑOL®</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+
+  /* ============ ICONS (hidden sprite) ============ */
+  /* rendered via <svg><use> below */
+
+  :root{
+    --dark-blue:#1C335F;
+    --sky:#69D2E7;
+    --orange:#FF8400;
+    --white:#FFFFFF;
+    --light-gray:#F5F7FA;
+    --text-gray:#5F6B7A;
+
+    --font-display:'Poppins', sans-serif;
+    --font-body:'Open Sans', sans-serif;
+
+    --radius-lg:22px;
+    --radius-md:14px;
+    --radius-sm:8px;
+
+    --shadow-soft: 0 10px 30px rgba(28,51,95,0.08);
+    --shadow-card: 0 6px 18px rgba(28,51,95,0.07);
+
+    --sheet-max: 880px;
+  }
+
+  *{ box-sizing:border-box; }
+
+  html{ scroll-behavior:smooth; }
+
+  body{
+    margin:0;
+    font-family:var(--font-body);
+    color:var(--dark-blue);
+    background:var(--light-gray);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  h1,h2,h3,h4{
+    font-family:var(--font-display);
+    color:var(--dark-blue);
+    margin:0;
+  }
+
+  a{ color:inherit; }
+
+  ::selection{ background:var(--sky); color:var(--dark-blue); }
+
+  img, svg{ display:block; }
+
+  .icon{
+    width:22px;
+    height:22px;
+    stroke:var(--orange);
+    fill:none;
+    stroke-width:1.8;
+    stroke-linecap:round;
+    stroke-linejoin:round;
+    flex-shrink:0;
+  }
+
+  /* ============ SKIP LINK / ACCESSIBILITY ============ */
+  .skip-link{
+    position:absolute;
+    left:-999px;
+    top:auto;
+    background:var(--dark-blue);
+    color:#fff;
+    padding:10px 16px;
+    border-radius:var(--radius-sm);
+    z-index:999;
+  }
+  .skip-link:focus{ left:16px; top:16px; }
+
+  :focus-visible{
+    outline:3px solid var(--orange);
+    outline-offset:2px;
+  }
+
+  /* ============ TOP NAV ============ */
+  .topnav{
+    position:sticky;
+    top:0;
+    z-index:100;
+    background:rgba(255,255,255,0.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid #e7ecf3;
+  }
+  .topnav-inner{
+    max-width:var(--sheet-max);
+    margin:0 auto;
+    padding:14px 24px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:16px;
+  }
+  .brand-mark{
+    font-family:var(--font-display);
+    font-weight:700;
+    font-size:0.95rem;
+    letter-spacing:0.02em;
+    color:var(--dark-blue);
+    text-decoration:none;
+    display:flex;
+    align-items:center;
+    gap:8px;
+  }
+  .brand-mark .dot{
+    width:8px; height:8px; border-radius:50%;
+    background:var(--orange);
+  }
+  .nav-links{
+    display:flex;
+    gap:22px;
+    list-style:none;
+    margin:0; padding:0;
+    font-size:0.88rem;
+    font-weight:600;
+  }
+  .nav-links a{
+    text-decoration:none;
+    color:var(--text-gray);
+    padding:6px 2px;
+    border-bottom:2px solid transparent;
+    transition:color .15s ease, border-color .15s ease;
+  }
+  .nav-links a:hover, .nav-links a:focus-visible{
+    color:var(--dark-blue);
+    border-color:var(--sky);
+  }
+  .nav-actions{ display:flex; align-items:center; gap:10px; }
+
+  .btn-reset{
+    background:none;
+    border:1px solid #e0e5ec;
+    color:var(--text-gray);
+    font-family:var(--font-body);
+    font-size:0.8rem;
+    font-weight:600;
+    padding:9px 14px;
+    border-radius:999px;
+    cursor:pointer;
+    transition:border-color .15s ease, color .15s ease;
+  }
+  .btn-reset:hover, .btn-reset:focus-visible{
+    border-color:var(--orange);
+    color:var(--orange);
+  }
+  @media (max-width:520px){
+    .btn-reset{ display:none; }
+  }
+
+  .btn-print{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    background:var(--orange);
+    color:#fff;
+    border:none;
+    font-family:var(--font-display);
+    font-weight:600;
+    font-size:0.85rem;
+    padding:10px 18px;
+    border-radius:999px;
+    cursor:pointer;
+    box-shadow:0 6px 16px rgba(255,132,0,0.28);
+    transition:transform .15s ease, box-shadow .15s ease;
+  }
+  .btn-print:hover{ transform:translateY(-1px); box-shadow:0 8px 20px rgba(255,132,0,0.35); }
+  .btn-print svg{ width:16px; height:16px; stroke:#fff; }
+
+  .menu-toggle{
+    display:none;
+    background:none;
+    border:1px solid #e0e5ec;
+    border-radius:var(--radius-sm);
+    width:40px; height:40px;
+    align-items:center;
+    justify-content:center;
+    cursor:pointer;
+  }
+  .menu-toggle svg{ stroke:var(--dark-blue); width:20px; height:20px; }
+  .mobile-reset-item{ display:none; }
+
+  @media (max-width: 760px){
+    .nav-links{
+      position:absolute;
+      top:100%; left:0; right:0;
+      background:#fff;
+      flex-direction:column;
+      gap:0;
+      padding:8px 24px 16px;
+      border-bottom:1px solid #e7ecf3;
+      display:none;
+    }
+    .nav-links.open{ display:flex; }
+    .nav-links a{ padding:10px 0; border-bottom:1px solid #f0f2f6; width:100%; }
+    .menu-toggle{ display:flex; }
+    .mobile-reset-item{ display:block; }
+    .mobile-reset-item a{ color:var(--orange); }
+  }
+
+  /* ============ LAYOUT / SHEETS ============ */
+  main{
+    padding:36px 20px 80px;
+  }
+
+  .sheet{
+    max-width:var(--sheet-max);
+    margin:0 auto 28px;
+    background:#fff;
+    border-radius:var(--radius-lg);
+    box-shadow:var(--shadow-soft);
+    padding:56px 60px;
+  }
+
+  .sheet-footer{
+    margin-top:40px;
+    padding-top:18px;
+    border-top:1px solid #eef1f5;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    font-size:0.75rem;
+    color:var(--text-gray);
+    font-weight:600;
+    letter-spacing:0.01em;
+  }
+  .sheet-footer .page-num::after{
+    content: "— " attr(data-page);
+  }
+
+  .eyebrow{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    font-family:var(--font-display);
+    font-weight:600;
+    font-size:0.78rem;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--orange);
+    margin-bottom:14px;
+  }
+  .eyebrow .bar{
+    width:22px; height:2px; background:var(--orange); display:inline-block;
+  }
+
+  .section-title{
+    font-size:2rem;
+    font-weight:700;
+    margin-bottom:18px;
+    line-height:1.2;
+  }
+
+  .lead-text p{
+    max-width:60ch;
+    color:var(--dark-blue) !important;
+    font-size:1.05rem;
+    margin:0 0 14px;
+  }
+  .lead-text p:last-child{ margin-bottom:0; }
+
+  .callout{
+    background:var(--light-gray);
+    border-left:4px solid var(--orange);
+    border-radius:var(--radius-md);
+    padding:22px 26px;
+    margin-top:26px;
+    font-family:var(--font-display);
+    font-weight:600;
+    font-size:1.1rem;
+    max-width:60ch;
+    color:var(--dark-blue);
+    break-inside:avoid;
+  }
+
+  /* ============ COVER ============ */
+  .cover{
+    background:linear-gradient(160deg, var(--dark-blue) 0%, #16294c 100%);
+    color:#fff;
+    padding:0;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    min-height:min(92vh, 900px);
+    text-align:center;
+  }
+  .cover-inner{
+    padding:70px 50px;
+    max-width:640px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+  }
+  .cover-illustration{ margin-bottom:36px; width:220px; height:150px; }
+  .cover-kicker{
+    font-family:var(--font-display);
+    font-weight:600;
+    font-size:0.82rem;
+    letter-spacing:0.16em;
+    text-transform:uppercase;
+    color:var(--sky);
+    margin-bottom:20px;
+  }
+  .cover-title{
+    font-size:2.6rem;
+    font-weight:800;
+    line-height:1.12;
+    color:#fff;
+    margin-bottom:18px;
+  }
+  .cover-subtitle{
+    font-family:var(--font-body);
+    font-size:1.1rem;
+    color:#cdd8ea;
+    max-width:44ch;
+    margin-bottom:34px;
+  }
+  .cover-tagline{
+    font-family:var(--font-display);
+    font-weight:700;
+    font-size:1.3rem;
+    color:var(--orange);
+    margin-bottom:40px;
+  }
+  .cover-signature{
+    font-size:0.95rem;
+    color:#a9b8d3;
+    font-weight:600;
+    letter-spacing:0.02em;
+  }
+  .cover-signature strong{ color:#fff; }
+
+  /* ============ HOW TO USE — STEPS ============ */
+  .steps{
+    display:grid;
+    grid-template-columns:repeat(5, 1fr);
+    gap:14px;
+    margin-top:30px;
+  }
+  .step-card{
+    background:var(--light-gray);
+    border-radius:var(--radius-md);
+    padding:20px 16px 18px;
+    text-align:left;
+    break-inside:avoid;
+  }
+  .step-num{
+    font-family:var(--font-display);
+    font-weight:800;
+    font-size:1.8rem;
+    color:var(--sky);
+    line-height:1;
+    margin-bottom:10px;
+  }
+  .step-card p{
+    font-size:0.85rem;
+    color:var(--dark-blue);
+    margin:0;
+  }
+  @media (max-width:760px){
+    .steps{ grid-template-columns:repeat(2, 1fr); }
+  }
+
+  /* ============ VERBS SECTION HEADER ============ */
+  .verbs-intro{
+    max-width:var(--sheet-max);
+    margin:0 auto 20px;
+    padding:0 8px;
+  }
+
+  .verb-guidance{
+    background:var(--light-gray);
+    border-radius:var(--radius-md);
+    padding:20px 24px;
+    margin-top:22px;
+    display:flex;
+    flex-direction:column;
+    gap:13px;
+  }
+  .verb-guidance-item{
+    display:flex;
+    align-items:flex-start;
+    gap:10px;
+    font-size:0.92rem;
+    font-weight:600;
+    color:var(--dark-blue);
+    line-height:1.4;
+  }
+  .verb-guidance-item svg{
+    flex-shrink:0;
+    margin-top:2px;
+    width:18px;
+    height:18px;
+  }
+
+  .verb-progress-bar{
+    margin-top:22px;
+    padding:0 2px;
+  }
+  .verb-progress-label{
+    font-family:var(--font-display);
+    font-weight:700;
+    font-size:0.85rem;
+    color:var(--dark-blue);
+    margin-bottom:10px;
+  }
+  .verb-dots{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+  }
+  .verb-dot{
+    width:16px;
+    height:16px;
+    border-radius:50%;
+    border:2px solid #dbe2ec;
+    background:#fff;
+    padding:0;
+    cursor:pointer;
+    transition:transform .12s ease, border-color .12s ease, background .12s ease;
+  }
+  .verb-dot:hover{ transform:scale(1.15); }
+  .verb-dot.completed{
+    background:var(--sky);
+    border-color:var(--sky);
+  }
+  .verb-dot.current{
+    border-color:var(--orange);
+    background:var(--orange);
+    transform:scale(1.25);
+  }
+  .verb-dot:focus-visible{
+    outline:3px solid var(--sky);
+    outline-offset:2px;
+  }
+
+  .verbs-grid{
+    max-width:640px;
+    margin:0 auto 20px;
+  }
+  @media (max-width:760px){
+    .sheet{ padding:40px 26px; }
+    .cover-inner{ padding:50px 28px; }
+  }
+
+  .verb-nav-wrap{
+    max-width:640px;
+    margin:0 auto 28px;
+    padding:0 2px;
+  }
+  .verb-nav-controls{
+    display:flex;
+    justify-content:space-between;
+    gap:14px;
+  }
+  .verb-nav-btn{
+    flex:1;
+    font-family:var(--font-display);
+    font-weight:700;
+    font-size:0.95rem;
+    padding:14px 20px;
+    border-radius:999px;
+    border:1.5px solid #dbe2ec;
+    background:#fff;
+    color:var(--dark-blue);
+    cursor:pointer;
+    transition:border-color .15s ease, background .15s ease, opacity .15s ease;
+  }
+  .verb-nav-btn:hover:not(:disabled){ border-color:var(--sky); }
+  .verb-nav-btn-primary{
+    background:var(--dark-blue);
+    color:#fff;
+    border-color:var(--dark-blue);
+  }
+  .verb-nav-btn-primary:hover:not(:disabled){ background:#16294c; border-color:#16294c; }
+  .verb-nav-btn:disabled{
+    opacity:0.4;
+    cursor:not-allowed;
+  }
+
+  /* ============ VERB CARD ============ */
+  .verb-card{
+    background:#fff;
+    border-radius:var(--radius-lg);
+    box-shadow:var(--shadow-card);
+    padding:34px 32px;
+    display:none;
+    flex-direction:column;
+    gap:20px;
+    break-inside:avoid;
+  }
+  .verb-card.active{
+    display:flex;
+  }
+  .verb-card-head{
+    display:flex;
+    align-items:baseline;
+    justify-content:space-between;
+    border-bottom:1px solid #eef1f5;
+    padding-bottom:16px;
+  }
+  .verb-number{
+    font-family:var(--font-display);
+    font-weight:800;
+    font-size:0.85rem;
+    color:var(--sky);
+    letter-spacing:0.06em;
+  }
+  .verb-word{
+    font-family:var(--font-display);
+    font-weight:800;
+    font-size:2.1rem;
+    color:var(--dark-blue);
+    line-height:1;
+  }
+  .verb-meaning{
+    font-size:0.9rem;
+    color:var(--text-gray);
+    font-weight:600;
+    margin-top:6px;
+  }
+
+  .verb-block-label{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    font-family:var(--font-display);
+    font-weight:700;
+    font-size:0.82rem;
+    letter-spacing:0.03em;
+    text-transform:uppercase;
+    color:var(--dark-blue);
+    margin-bottom:10px;
+  }
+
+  .es-line{
+    font-family:var(--font-display);
+    font-weight:600;
+    font-size:1.15rem;
+    color:var(--dark-blue);
+    margin-bottom:2px;
+  }
+  .en-line{
+    font-size:0.88rem;
+    color:var(--text-gray);
+    margin-bottom:12px;
+  }
+  .es-line:last-of-type, .en-line:last-of-type{ margin-bottom:0; }
+
+  .qa-item{ margin-bottom:12px; }
+  .qa-item:last-child{ margin-bottom:0; }
+
+  .micro-note{
+    font-size:0.82rem;
+    font-style:italic;
+    color:var(--text-gray);
+    margin-top:4px;
+    padding-left:2px;
+    border-left:2px solid var(--sky);
+    padding-left:10px;
+  }
+
+  .tag-pill{
+    display:inline-block;
+    font-family:var(--font-display);
+    font-weight:700;
+    font-size:0.7rem;
+    letter-spacing:0.04em;
+    text-transform:uppercase;
+    color:var(--orange);
+    border:1px solid var(--orange);
+    border-radius:999px;
+    padding:4px 10px;
+    margin-top:6px;
+  }
+
+  .your-turn{
+    background:rgba(105,210,231,0.14);
+    border-radius:var(--radius-md);
+    padding:18px 20px;
+  }
+  .fill-line{
+    font-family:var(--font-display);
+    font-weight:600;
+    font-size:1.05rem;
+    color:var(--dark-blue);
+    border-bottom:1.5px solid #b9c6da;
+    padding:6px 4px 8px;
+    min-height:1.4em;
+    outline:none;
+  }
+  .fill-line:empty:before{
+    content:attr(data-placeholder);
+    color:#9aa7bd;
+    font-weight:400;
+    font-size:0.95rem;
+  }
+
+  /* ============ MINI CONVERSATION ============ */
+  .chat-window{
+    margin-top:24px;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+  }
+  .bubble{
+    max-width:72%;
+    padding:12px 18px;
+    border-radius:18px;
+    font-family:var(--font-display);
+    font-weight:600;
+    font-size:1rem;
+  }
+  .bubble.a{
+    align-self:flex-start;
+    background:var(--light-gray);
+    color:var(--dark-blue);
+    border-bottom-left-radius:4px;
+  }
+  .bubble.b{
+    align-self:flex-end;
+    background:var(--dark-blue);
+    color:#fff;
+    border-bottom-right-radius:4px;
+  }
+
+  .verbs-used{
+    margin-top:30px;
+  }
+  .tag-row{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-top:12px;
+  }
+  .verb-tag{
+    background:var(--light-gray);
+    color:var(--dark-blue);
+    font-family:var(--font-display);
+    font-weight:700;
+    font-size:0.82rem;
+    padding:7px 14px;
+    border-radius:999px;
+    border:1px solid #e3e8f0;
+  }
+
+  /* ============ DAILY CHALLENGE ============ */
+  .challenge-list{
+    margin-top:22px;
+    display:flex;
+    flex-direction:column;
+    gap:16px;
+  }
+  .challenge-item{
+    display:flex;
+    align-items:flex-start;
+    gap:14px;
+    padding:16px 18px;
+    background:var(--light-gray);
+    border-radius:var(--radius-md);
+    break-inside:avoid;
+  }
+  .challenge-item svg{ margin-top:3px; }
+  .challenge-text .es-line{ margin-bottom:2px; }
+
+  /* ============ TRACKER TABLE ============ */
+  .tracker-table{
+    width:100%;
+    border-collapse:separate;
+    border-spacing:0;
+    margin-top:24px;
+    font-size:0.92rem;
+  }
+  .tracker-table th{
+    font-family:var(--font-display);
+    font-weight:700;
+    color:var(--dark-blue);
+    text-align:left;
+    padding:12px 14px;
+    border-bottom:2px solid var(--dark-blue);
+    font-size:0.85rem;
+  }
+  .tracker-table tr{
+    break-inside:avoid;
+  }
+  .tracker-table td{
+    padding:14px;
+    border-bottom:1px solid #eef1f5;
+    color:var(--dark-blue);
+  }
+  .tracker-table tr:last-child td{ border-bottom:none; }
+  .checkbox{
+    width:22px; height:22px;
+    border:1.5px solid #b9c6da;
+    border-radius:5px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    background:#fff;
+    padding:0;
+    cursor:pointer;
+    transition:background .12s ease, border-color .12s ease;
+  }
+  .checkbox svg{
+    width:14px; height:14px;
+    stroke:#fff;
+    stroke-width:3;
+    fill:none;
+    opacity:0;
+    transform:scale(0.6);
+    transition:opacity .12s ease, transform .12s ease;
+  }
+  .checkbox.checked{
+    background:var(--orange);
+    border-color:var(--orange);
+  }
+  .checkbox.checked svg{
+    opacity:1;
+    transform:scale(1);
+  }
+  .checkbox:focus-visible{
+    outline:3px solid var(--sky);
+    outline-offset:2px;
+  }
+  .autosave-note{
+    margin-top:16px;
+    font-size:0.78rem;
+    color:var(--text-gray);
+    font-style:italic;
+  }
+
+  .reflection{
+    margin-top:34px;
+  }
+  .reflection h3{
+    font-size:1.1rem;
+    margin-bottom:24px;
+  }
+  .reflection-item{
+    margin-bottom:22px;
+    break-inside:avoid;
+  }
+  .reflection-q{
+    font-family:var(--font-display);
+    font-weight:700;
+    color:var(--dark-blue);
+    margin-bottom:10px;
+  }
+  .reflection-line{
+    border-bottom:1.5px solid #b9c6da;
+    height:1.6em;
+  }
+
+  /* ============ FINAL PAGE ============ */
+  .talk-about-list{
+    list-style:none;
+    margin:20px 0 0;
+    padding:0;
+    display:grid;
+    grid-template-columns:repeat(2, 1fr);
+    gap:10px 24px;
+  }
+  .talk-about-list li{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-family:var(--font-display);
+    font-weight:600;
+    color:var(--dark-blue);
+    font-size:0.98rem;
+  }
+  .talk-about-list li::before{
+    content:"";
+    width:8px; height:8px;
+    background:var(--orange);
+    border-radius:50%;
+    flex-shrink:0;
+  }
+  @media (max-width:600px){
+    .talk-about-list{ grid-template-columns:1fr; }
+  }
+
+  .cta-box{
+    margin-top:28px;
+    background:var(--dark-blue);
+    color:#fff;
+    border-radius:var(--radius-lg);
+    padding:30px 36px;
+    text-align:center;
+    break-inside:avoid;
+  }
+  .cta-box p{
+    color:#cdd8ea;
+    max-width:48ch;
+    margin:0 auto 20px;
+    font-size:0.98rem;
+  }
+  .cta-button{
+    display:inline-block;
+    background:var(--orange);
+    color:#fff;
+    font-family:var(--font-display);
+    font-weight:700;
+    font-size:1.05rem;
+    text-decoration:none;
+    padding:16px 32px;
+    border-radius:999px;
+    box-shadow:0 8px 20px rgba(255,132,0,0.3);
+    transition:transform .15s ease, box-shadow .15s ease;
+  }
+  .cta-button:hover{
+    transform:translateY(-2px);
+    box-shadow:0 10px 24px rgba(255,132,0,0.4);
+  }
+  .cta-button:focus-visible{
+    outline:3px solid #fff;
+    outline-offset:3px;
+  }
+
+  .final-signature{
+    margin-top:24px;
+    text-align:center;
+    font-family:var(--font-display);
+    font-weight:700;
+    color:var(--dark-blue);
+  }
+  .final-signature .brand-line{ color:var(--orange); }
+
+  .closing-line{
+    margin-top:20px;
+    text-align:center;
+    font-family:var(--font-display);
+    font-weight:600;
+    font-size:1.15rem;
+    color:var(--dark-blue);
+    max-width:52ch;
+    margin-left:auto;
+    margin-right:auto;
+    line-height:1.5;
+  }
+
+  /* ============ PRINT ============ */
+  @media print{
+    @page{
+      size:A4;
+      margin:16mm 14mm;
+    }
+    *{
+      -webkit-print-color-adjust:exact !important;
+      print-color-adjust:exact !important;
+      color-adjust:exact !important;
+    }
+    body{ background:#fff; }
+    .topnav{ display:none; }
+    .autosave-note{ display:none; }
+    main{ padding:0; }
+    .sheet, .verbs-grid, .verbs-intro{
+      max-width:none;
+      box-shadow:none;
+      border-radius:0;
+    }
+    .sheet{
+      margin:0;
+      padding:0;
+      page-break-after:always;
+      break-after:page;
+      min-height:auto;
+    }
+    .sheet:last-of-type{ page-break-after:auto; }
+    .cover{ min-height:100vh; }
+    .verbs-intro{ page-break-after:always; break-after:page; padding:0; margin-bottom:0; }
+    .verbs-grid{
+      display:block;
+      margin:0;
+    }
+    .verb-guidance,
+    .verb-progress-bar,
+    .verb-nav-wrap{
+      display:none;
+    }
+    .verb-card{
+      display:flex !important;
+      box-shadow:none;
+      border-radius:0;
+      page-break-after:always;
+      break-after:page;
+      min-height:90vh;
+      justify-content:flex-start;
+    }
+    .verb-card:last-child{ page-break-after:auto; break-after:auto; }
+    a[href]:after{ content:""; }
+  }
+
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#welcome">Skip to content</a>
+
+<!-- ============ ICON SPRITE ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="icon-star" viewBox="0 0 24 24">
+      <polygon points="12 2.5 15.09 8.76 22 9.77 17 14.64 18.18 21.52 12 18.27 5.82 21.52 7 14.64 2 9.77 8.91 8.76" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-chat" viewBox="0 0 24 24">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+    </symbol>
+    <symbol id="icon-pencil" viewBox="0 0 24 24">
+      <path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"/>
+      <path d="M15 5l4 4"/>
+    </symbol>
+    <symbol id="icon-target" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9"/>
+      <circle cx="12" cy="12" r="5"/>
+      <circle cx="12" cy="12" r="1"/>
+    </symbol>
+    <symbol id="icon-bulb" viewBox="0 0 24 24">
+      <path d="M9 18h6"/>
+      <path d="M10 21h4"/>
+      <path d="M12 3a6 6 0 0 0-3.5 10.9c.6.45 1 1.2 1 2.1h5c0-.9.4-1.65 1-2.1A6 6 0 0 0 12 3z"/>
+    </symbol>
+    <symbol id="icon-calendar" viewBox="0 0 24 24">
+      <rect x="3" y="4.5" width="18" height="16" rx="2.5"/>
+      <path d="M16 2.5v4M8 2.5v4M3 9.5h18"/>
+      <path d="M8.5 14l2 2 4.5-4.5"/>
+    </symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24">
+      <path d="M3 6h18M3 12h18M3 18h18"/>
+    </symbol>
+    <symbol id="icon-device" viewBox="0 0 24 24">
+      <rect x="3" y="4" width="18" height="12" rx="2"/>
+      <path d="M8 20h8M12 16v4"/>
+    </symbol>
+    <symbol id="icon-print" viewBox="0 0 24 24">
+      <path d="M6 9V3h12v6M6 18H4a1 1 0 0 1-1-1v-5a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1h-2M6 14h12v7H6z"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ============ TOP NAV ============ -->
+<nav class="topnav" aria-label="Guide navigation">
+  <div class="topnav-inner">
+    <a class="brand-mark" href="#top"><span class="dot"></span>YOU EN ESPAÑOL®</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#welcome">Welcome</a></li>
+      <li><a href="#how-to-use">How to Use</a></li>
+      <li><a href="#verbs">Verbs</a></li>
+      <li><a href="#conversation">Conversation</a></li>
+      <li><a href="#challenge">Challenge</a></li>
+      <li><a href="#tracker">Tracker</a></li>
+      <li><a href="#final">Keep Going</a></li>
+      <li class="mobile-reset-item"><a href="#" id="resetBtnMobile">Reset my saved progress</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="btn-reset" id="resetBtn" type="button" title="Clear your saved answers and checkmarks in this browser">Reset progress</button>
+      <button class="btn-print" id="printBtn" type="button">
+        <svg viewBox="0 0 24 24"><use href="#icon-print"/></svg>
+        Download / Print PDF
+      </button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <svg viewBox="0 0 24 24"><use href="#icon-menu"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<main id="top">
+
+  <!-- ============ COVER ============ -->
+  <section class="sheet cover" id="cover" aria-label="Cover">
+    <div class="cover-inner">
+      <svg class="cover-illustration" viewBox="0 0 220 150" aria-hidden="true">
+        <path d="M14 20 h100 a14 14 0 0 1 14 14 v40 a14 14 0 0 1 -14 14 h-58 l-20 18 v-18 h-22 a14 14 0 0 1 -14 -14 v-40 a14 14 0 0 1 14 -14 z"
+              fill="none" stroke="#69D2E7" stroke-width="3"/>
+        <path d="M92 46 h100 a14 14 0 0 1 14 14 v34 a14 14 0 0 1 -14 14 h-16 v16 l-18 -16 h-66 a14 14 0 0 1 -14 -14 v-34 a14 14 0 0 1 14 -14 z"
+              fill="none" stroke="#FF8400" stroke-width="3"/>
+        <circle cx="46" cy="52" r="4" fill="#69D2E7"/>
+        <circle cx="62" cy="52" r="4" fill="#69D2E7"/>
+        <circle cx="78" cy="52" r="4" fill="#69D2E7"/>
+        <circle cx="132" cy="76" r="4" fill="#FF8400"/>
+        <circle cx="148" cy="76" r="4" fill="#FF8400"/>
+        <circle cx="164" cy="76" r="4" fill="#FF8400"/>
+      </svg>
+      <p class="cover-kicker">A YOU EN ESPAÑOL® Guide</p>
+      <h1 class="cover-title">Your Conversation Verb Starter Kit</h1>
+      <p class="cover-subtitle">The 15 Spanish Verbs You'll Actually Use in Your First Conversations</p>
+      <p class="cover-tagline">Stop translating. Start speaking.</p>
+      <p class="cover-signature">By <strong>Lorena</strong> | YOU EN ESPAÑOL®</p>
+    </div>
+  </section>
+
+  <!-- ============ WELCOME ============ -->
+  <section class="sheet" id="welcome" aria-label="Welcome">
+    <p class="eyebrow"><span class="bar"></span>Start Here</p>
+    <h2 class="section-title">Welcome</h2>
+    <div class="lead-text">
+      <p>Most people start Spanish by memorizing hundreds of random words.</p>
+      <p>That's why they freeze when someone asks a simple question.</p>
+      <p>This guide is different.</p>
+      <p>Instead of giving you long vocabulary lists, you'll learn the verbs that appear constantly in real conversations.</p>
+      <p>Master these first.</p>
+      <p>Then build everything else on top of them.</p>
+    </div>
+    <div class="callout">You don't need hundreds of words to start speaking. You need a few useful verbs that you know how to use.</div>
+    <div class="sheet-footer">
+      <span>YOU EN ESPAÑOL® | Your Conversation Verb Starter Kit</span>
+      <span class="page-num" data-page="02"></span>
+    </div>
+  </section>
+
+  <!-- ============ HOW TO USE ============ -->
+  <section class="sheet" id="how-to-use" aria-label="How to use this guide">
+    <p class="eyebrow"><span class="bar"></span>Before You Start</p>
+    <h2 class="section-title">How to Use This Guide</h2>
+    <div class="lead-text">
+      <p>Don't memorize.</p>
+      <p>Instead:</p>
+    </div>
+    <div class="steps">
+      <div class="step-card"><div class="step-num">1</div><p>Read the Spanish sentence aloud.</p></div>
+      <div class="step-card"><div class="step-num">2</div><p>Read the English translation.</p></div>
+      <div class="step-card"><div class="step-num">3</div><p>Answer the questions.</p></div>
+      <div class="step-card"><div class="step-num">4</div><p>Create one sentence about yourself.</p></div>
+      <div class="step-card"><div class="step-num">5</div><p>Repeat the activity another day without looking at your previous answer.</p></div>
+    </div>
+    <div class="callout">Five minutes a day is enough to start building stronger speaking habits.</div>
+    <div class="sheet-footer">
+      <span>YOU EN ESPAÑOL® | Your Conversation Verb Starter Kit</span>
+      <span class="page-num" data-page="03"></span>
+    </div>
+  </section>
+
+  <!-- ============ VERBS INTRO ============ -->
+  <div class="verbs-intro" id="verbs" aria-label="The 15 verbs">
+    <p class="eyebrow"><span class="bar"></span>The Core 15</p>
+    <h2 class="section-title">The 15 Verbs You'll Actually Use</h2>
+
+    <div class="verb-guidance">
+      <div class="verb-guidance-item">
+        <svg class="icon"><use href="#icon-calendar"/></svg>
+        <span>Practice one verb per day. Don't rush ahead — come back tomorrow for the next one.</span>
+      </div>
+      <div class="verb-guidance-item">
+        <svg class="icon"><use href="#icon-chat"/></svg>
+        <span>Answer every question in Spanish, thinking about your own real life — not a translation exercise.</span>
+      </div>
+      <div class="verb-guidance-item">
+        <svg class="icon"><use href="#icon-pencil"/></svg>
+        <span>You can answer with a different verb if that's how you'd really say it. These are starting points, not strict rules.</span>
+      </div>
+      <div class="verb-guidance-item">
+        <svg class="icon"><use href="#icon-device"/></svg>
+        <span>Your progress saves only on this device and browser — it won't follow you to another computer or phone.</span>
+      </div>
+    </div>
+
+    <div class="verb-progress-bar">
+      <p class="verb-progress-label">Verb <span id="verbCurrentNum">1</span> of 15</p>
+      <div class="verb-dots" id="verbDots" role="tablist" aria-label="Jump to a verb">
+        <button type="button" class="verb-dot" data-index="0" aria-label="Verb 1 — Ser"></button>
+        <button type="button" class="verb-dot" data-index="1" aria-label="Verb 2 — Estar"></button>
+        <button type="button" class="verb-dot" data-index="2" aria-label="Verb 3 — Tener"></button>
+        <button type="button" class="verb-dot" data-index="3" aria-label="Verb 4 — Ir"></button>
+        <button type="button" class="verb-dot" data-index="4" aria-label="Verb 5 — Hacer"></button>
+        <button type="button" class="verb-dot" data-index="5" aria-label="Verb 6 — Gustar"></button>
+        <button type="button" class="verb-dot" data-index="6" aria-label="Verb 7 — Poder"></button>
+        <button type="button" class="verb-dot" data-index="7" aria-label="Verb 8 — Querer"></button>
+        <button type="button" class="verb-dot" data-index="8" aria-label="Verb 9 — Venir"></button>
+        <button type="button" class="verb-dot" data-index="9" aria-label="Verb 10 — Vivir"></button>
+        <button type="button" class="verb-dot" data-index="10" aria-label="Verb 11 — Hablar"></button>
+        <button type="button" class="verb-dot" data-index="11" aria-label="Verb 12 — Comer"></button>
+        <button type="button" class="verb-dot" data-index="12" aria-label="Verb 13 — Beber"></button>
+        <button type="button" class="verb-dot" data-index="13" aria-label="Verb 14 — Trabajar"></button>
+        <button type="button" class="verb-dot" data-index="14" aria-label="Verb 15 — Necesitar"></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="verbs-grid" id="verbsGrid">
+
+    <!-- VERB 1 — SER -->
+    <article class="verb-card active" id="verb-1" data-index="0">
+      <div class="verb-card-head">
+        <div>
+          <div class="verb-word">Ser</div>
+          <div class="verb-meaning">Meaning: to be</div>
+        </div>
+        <div class="verb-number">01 / 15</div>
+      </div>
+
+      <div>
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-star"/></svg>Example</p>
+        <p class="es-line">Soy profesor.</p>
+        <p class="en-line">I'm a teacher.</p>
+      </div>
+
+      <div>
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-chat"/></svg>Useful Questions</p>
+        <div class="qa-item">
+          <p class="es-line">¿Eres de Estados Unidos?</p>
+          <p class="en-line">Are you from the United States?</p>
+        </div>
+        <div class="qa-item">
+          <p class="es-line">¿Quién eres?</p>
+          <p class="en-line">Who are you?</p>
+        </div>
+        <div class="qa-item">
+          <p class="es-line">¿Cómo eres?</p>
+          <p class="en-line">What are you like?</p>
+          <p class="micro-note">This question asks about your personality or characteristics.</p>
+        </div>
+      </div>
+
+      <div class="your-turn">
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-pencil"/></svg>Your Turn</p>
+        <p class="fill-line" contenteditable="true" data-placeholder="Soy ..." data-key="verb-1-turn">Soy </p>
+      </div>
+    </article>
+
+    <!-- VERB 2 — ESTAR -->
+    <article class="verb-card" id="verb-2" data-index="1">
+      <div class="verb-card-head">
+        <div>
+          <div class="verb-word">Estar</div>
+          <div class="verb-meaning">Meaning: to be</div>
+        </div>
+        <div class="verb-number">02 / 15</div>
+      </div>
+
+      <div>
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-star"/></svg>Examples</p>
+        <p class="es-line">Estoy cansado.</p>
+        <p class="en-line">I'm tired.</p>
+        <p class="es-line">Estoy en casa.</p>
+        <p class="en-line">I'm at home.</p>
+      </div>
+
+      <div>
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-chat"/></svg>Useful Questions</p>
+        <div class="qa-item">
+          <p class="es-line">¿Cómo estás?</p>
+          <p class="en-line">How are you?</p>
+        </div>
+        <div class="qa-item">
+          <p class="es-line">¿Dónde estás?</p>
+          <p class="en-line">Where are you?</p>
+        </div>
+      </div>
+
+      <div class="your-turn">
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-pencil"/></svg>Your Turn</p>
+        <p class="fill-line" contenteditable="true" data-placeholder="Estoy ..." data-key="verb-2-turn">Estoy </p>
+      </div>
+    </article>
+
+    <!-- VERB 3 — TENER -->
+    <article class="verb-card" id="verb-3" data-index="2">
+      <div class="verb-card-head">
+        <div>
+          <div class="verb-word">Tener</div>
+          <div class="verb-meaning">Meaning: to have</div>
+        </div>
+        <div class="verb-number">03 / 15</div>
+      </div>
+
+      <div>
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-star"/></svg>Examples</p>
+        <p class="es-line">Tengo dos hijos.</p>
+        <p class="en-line">I have two children.</p>
+        <p class="es-line">Tengo hambre.</p>
+        <p class="en-line">I'm hungry.</p>
+      </div>
+
+      <div>
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-chat"/></svg>Useful Questions</p>
+        <div class="qa-item">
+          <p class="es-line">¿Qué tienes?</p>
+          <p class="en-line">What do you have?</p>
+        </div>
+        <div class="qa-item">
+          <p class="es-line">¿Cuántos años tienes?</p>
+          <p class="en-line">How old are you?</p>
+        </div>
+      </div>
+
+      <div class="your-turn">
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-pencil"/></svg>Your Turn</p>
+        <p class="fill-line" contenteditable="true" data-placeholder="Tengo ..." data-key="verb-3-turn">Tengo </p>
+      </div>
+    </article>
+
+    <!-- VERB 4 — IR -->
+    <article class="verb-card" id="verb-4" data-index="3">
+      <div class="verb-card-head">
+        <div>
+          <div class="verb-word">Ir</div>
+          <div class="verb-meaning">Meaning: to go</div>
+        </div>
+        <div class="verb-number">04 / 15</div>
+      </div>
+
+      <div>
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-star"/></svg>Examples</p>
+        <p class="es-line">Voy al trabajo.</p>
+        <p class="en-line">I'm going to work.</p>
+        <p class="es-line">Voy a Colombia.</p>
+        <p class="en-line">I'm going to Colombia.</p>
+      </div>
+
+      <div>
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-chat"/></svg>Useful Questions</p>
+        <div class="qa-item">
+          <p class="es-line">¿Adónde vas?</p>
+          <p class="en-line">Where are you going?</p>
+        </div>
+        <div class="qa-item">
+          <p class="es-line">¿Con quién vas?</p>
+          <p class="en-line">Who are you going with?</p>
+        </div>
+      </div>
+
+      <div class="your-turn">
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-pencil"/></svg>Your Turn</p>
+        <p class="fill-line" contenteditable="true" data-placeholder="Voy a ..." data-key="verb-4-turn">Voy a </p>
+      </div>
+    </article>
+
+    <!-- VERB 5 — HACER -->
+    <article class="verb-card" id="verb-5" data-index="4">
+      <div class="verb-card-head">
+        <div>
+          <div class="verb-word">Hacer</div>
+          <div class="verb-meaning">Meaning: to do / to make</div>
+        </div>
+        <div class="verb-number">05 / 15</div>
+      </div>
+
+      <div>
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-star"/></svg>Example</p>
+        <p class="es-line">Hago ejercicio.</p>
+        <p class="en-line">I exercise.</p>
+      </div>
+
+      <div>
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-chat"/></svg>Useful Question</p>
+        <div class="qa-item">
+          <p class="es-line">¿Qué haces?</p>
+          <p class="en-line">What do you do?</p>
+          <p class="micro-note">Depending on the context, this question can ask about your job, your current activity or something you usually do.</p>
+        </div>
+      </div>
+
+      <div class="your-turn">
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-pencil"/></svg>Your Turn</p>
+        <p class="fill-line" contenteditable="true" data-placeholder="Your answer in Spanish..." data-key="verb-5-turn"></p>
+      </div>
+    </article>
+
+    <!-- VERB 6 — GUSTAR -->
+    <article class="verb-card" id="verb-6" data-index="5">
+      <div class="verb-card-head">
+        <div>
+          <div class="verb-word">Gustar</div>
+          <div class="verb-meaning">Meaning: to like</div>
+        </div>
+        <div class="verb-number">06 / 15</div>
+      </div>
+
+      <div>
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-star"/></svg>Example</p>
+        <p class="es-line">Me gusta el café.</p>
+        <p class="en-line">I like coffee.</p>
+      </div>
+
+      <div>
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-chat"/></svg>Useful Question</p>
+        <div class="qa-item">
+          <p class="es-line">¿Qué te gusta hacer?</p>
+          <p class="en-line">What do you like to do?</p>
+        </div>
+      </div>
+
+      <div class="your-turn">
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-pencil"/></svg>Your Turn</p>
+        <p class="fill-line" contenteditable="true" data-placeholder="Me gusta ..." data-key="verb-6-turn">Me gusta </p>
+      </div>
+    </article>
+
+    <!-- VERB 7 — PODER -->
+    <article class="verb-card" id="verb-7" data-index="6">
+      <div class="verb-card-head">
+        <div>
+          <div class="verb-word">Poder</div>
+          <div class="verb-meaning">Meaning: can / to be able to</div>
+        </div>
+        <div class="verb-number">07 / 15</div>
+      </div>
+
+      <div>
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-star"/></svg>Example</p>
+        <p class="es-line">Puedo ayudarte.</p>
+        <p class="en-line">I can help you.</p>
+      </div>
+
+      <div>
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-chat"/></svg>Useful Question</p>
+        <div class="qa-item">
+          <p class="es-line">¿Puedes repetir?</p>
+          <p class="en-line">Can you repeat?</p>
+          <span class="tag-pill">Conversation saver</span>
+        </div>
+      </div>
+
+      <div class="your-turn">
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-pencil"/></svg>Your Turn</p>
+        <p class="fill-line" contenteditable="true" data-placeholder="Puedo ..." data-key="verb-7-turn">Puedo </p>
+      </div>
+    </article>
+
+    <!-- VERB 8 — QUERER -->
+    <article class="verb-card" id="verb-8" data-index="7">
+      <div class="verb-card-head">
+        <div>
+          <div class="verb-word">Querer</div>
+          <div class="verb-meaning">Meaning: to want</div>
+        </div>
+        <div class="verb-number">08 / 15</div>
+      </div>
+
+      <div>
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-star"/></svg>Example</p>
+        <p class="es-line">Quiero aprender español.</p>
+        <p class="en-line">I want to learn Spanish.</p>
+      </div>
+
+      <div>
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-chat"/></svg>Useful Question</p>
+        <div class="qa-item">
+          <p class="es-line">¿Qué quieres hacer?</p>
+          <p class="en-line">What do you want to do?</p>
+        </div>
+      </div>
+
+      <div class="your-turn">
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-pencil"/></svg>Your Turn</p>
+        <p class="fill-line" contenteditable="true" data-placeholder="Quiero ..." data-key="verb-8-turn">Quiero </p>
+      </div>
+    </article>
+
+    <!-- VERB 9 — VENIR -->
+    <article class="verb-card" id="verb-9" data-index="8">
+      <div class="verb-card-head">
+        <div>
+          <div class="verb-word">Venir</div>
+          <div class="verb-meaning">Meaning: to come</div>
+        </div>
+        <div class="verb-number">09 / 15</div>
+      </div>
+
+      <div>
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-star"/></svg>Example</p>
+        <p class="es-line">Vengo de Canadá.</p>
+        <p class="en-line">I come from Canada.</p>
+      </div>
+
+      <div>
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-chat"/></svg>Useful Question</p>
+        <div class="qa-item">
+          <p class="es-line">¿De dónde vienes?</p>
+          <p class="en-line">Where do you come from?</p>
+          <p class="micro-note">In everyday English, this is usually expressed as "Where are you from?"</p>
+        </div>
+      </div>
+
+      <div class="your-turn">
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-pencil"/></svg>Your Turn</p>
+        <p class="fill-line" contenteditable="true" data-placeholder="Vengo de ..." data-key="verb-9-turn">Vengo de </p>
+      </div>
+    </article>
+
+    <!-- VERB 10 — VIVIR -->
+    <article class="verb-card" id="verb-10" data-index="9">
+      <div class="verb-card-head">
+        <div>
+          <div class="verb-word">Vivir</div>
+          <div class="verb-meaning">Meaning: to live</div>
+        </div>
+        <div class="verb-number">10 / 15</div>
+      </div>
+
+      <div>
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-star"/></svg>Example</p>
+        <p class="es-line">Vivo en Chicago.</p>
+        <p class="en-line">I live in Chicago.</p>
+      </div>
+
+      <div>
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-chat"/></svg>Useful Question</p>
+        <div class="qa-item">
+          <p class="es-line">¿Dónde vives?</p>
+          <p class="en-line">Where do you live?</p>
+        </div>
+      </div>
+
+      <div class="your-turn">
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-pencil"/></svg>Your Turn</p>
+        <p class="fill-line" contenteditable="true" data-placeholder="Vivo en ..." data-key="verb-10-turn">Vivo en </p>
+      </div>
+    </article>
+
+    <!-- VERB 11 — HABLAR -->
+    <article class="verb-card" id="verb-11" data-index="10">
+      <div class="verb-card-head">
+        <div>
+          <div class="verb-word">Hablar</div>
+          <div class="verb-meaning">Meaning: to speak</div>
+        </div>
+        <div class="verb-number">11 / 15</div>
+      </div>
+
+      <div>
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-star"/></svg>Example</p>
+        <p class="es-line">Hablo inglés.</p>
+        <p class="en-line">I speak English.</p>
+      </div>
+
+      <div>
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-chat"/></svg>Useful Question</p>
+        <div class="qa-item">
+          <p class="es-line">¿Hablas español?</p>
+          <p class="en-line">Do you speak Spanish?</p>
+        </div>
+      </div>
+
+      <div class="your-turn">
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-pencil"/></svg>Your Turn</p>
+        <p class="fill-line" contenteditable="true" data-placeholder="Hablo ..." data-key="verb-11-turn">Hablo </p>
+      </div>
+    </article>
+
+    <!-- VERB 12 — COMER -->
+    <article class="verb-card" id="verb-12" data-index="11">
+      <div class="verb-card-head">
+        <div>
+          <div class="verb-word">Comer</div>
+          <div class="verb-meaning">Meaning: to eat</div>
+        </div>
+        <div class="verb-number">12 / 15</div>
+      </div>
+
+      <div>
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-star"/></svg>Example</p>
+        <p class="es-line">Como muy tarde.</p>
+        <p class="en-line">I eat very late.</p>
+      </div>
+
+      <div>
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-chat"/></svg>Useful Question</p>
+        <div class="qa-item">
+          <p class="es-line">¿Qué comes normalmente?</p>
+          <p class="en-line">What do you usually eat?</p>
+        </div>
+      </div>
+
+      <div class="your-turn">
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-pencil"/></svg>Your Turn</p>
+        <p class="fill-line" contenteditable="true" data-placeholder="Normalmente como ..." data-key="verb-12-turn">Normalmente como </p>
+      </div>
+    </article>
+
+    <!-- VERB 13 — BEBER -->
+    <article class="verb-card" id="verb-13" data-index="12">
+      <div class="verb-card-head">
+        <div>
+          <div class="verb-word">Beber</div>
+          <div class="verb-meaning">Meaning: to drink</div>
+        </div>
+        <div class="verb-number">13 / 15</div>
+      </div>
+
+      <div>
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-star"/></svg>Example</p>
+        <p class="es-line">Bebo mucho café.</p>
+        <p class="en-line">I drink a lot of coffee.</p>
+      </div>
+
+      <div>
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-chat"/></svg>Useful Question</p>
+        <div class="qa-item">
+          <p class="es-line">¿Qué bebes normalmente?</p>
+          <p class="en-line">What do you usually drink?</p>
+        </div>
+      </div>
+
+      <div class="your-turn">
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-pencil"/></svg>Your Turn</p>
+        <p class="fill-line" contenteditable="true" data-placeholder="Normalmente bebo ..." data-key="verb-13-turn">Normalmente bebo </p>
+      </div>
+    </article>
+
+    <!-- VERB 14 — TRABAJAR -->
+    <article class="verb-card" id="verb-14" data-index="13">
+      <div class="verb-card-head">
+        <div>
+          <div class="verb-word">Trabajar</div>
+          <div class="verb-meaning">Meaning: to work</div>
+        </div>
+        <div class="verb-number">14 / 15</div>
+      </div>
+
+      <div>
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-star"/></svg>Example</p>
+        <p class="es-line">Trabajo desde casa.</p>
+        <p class="en-line">I work from home.</p>
+      </div>
+
+      <div>
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-chat"/></svg>Useful Question</p>
+        <div class="qa-item">
+          <p class="es-line">¿Dónde trabajas?</p>
+          <p class="en-line">Where do you work?</p>
+        </div>
+      </div>
+
+      <div class="your-turn">
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-pencil"/></svg>Your Turn</p>
+        <p class="fill-line" contenteditable="true" data-placeholder="Trabajo ..." data-key="verb-14-turn">Trabajo </p>
+      </div>
+    </article>
+
+    <!-- VERB 15 — NECESITAR -->
+    <article class="verb-card" id="verb-15" data-index="14">
+      <div class="verb-card-head">
+        <div>
+          <div class="verb-word">Necesitar</div>
+          <div class="verb-meaning">Meaning: to need</div>
+        </div>
+        <div class="verb-number">15 / 15</div>
+      </div>
+
+      <div>
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-star"/></svg>Example</p>
+        <p class="es-line">Necesito practicar.</p>
+        <p class="en-line">I need to practice.</p>
+      </div>
+
+      <div>
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-chat"/></svg>Useful Question</p>
+        <div class="qa-item">
+          <p class="es-line">¿Qué necesitas hoy?</p>
+          <p class="en-line">What do you need today?</p>
+        </div>
+      </div>
+
+      <div class="your-turn">
+        <p class="verb-block-label"><svg class="icon"><use href="#icon-pencil"/></svg>Your Turn</p>
+        <p class="fill-line" contenteditable="true" data-placeholder="Necesito ..." data-key="verb-15-turn">Necesito </p>
+      </div>
+    </article>
+
+  </div>
+
+  <div class="verb-nav-wrap">
+    <div class="verb-nav-controls">
+      <button type="button" class="verb-nav-btn" id="verbPrev">← Previous</button>
+      <button type="button" class="verb-nav-btn verb-nav-btn-primary" id="verbNext">Next →</button>
+    </div>
+    <p class="autosave-note">Your answers and progress save automatically — but only on this device and browser.</p>
+  </div>
+
+  <!-- ============ MINI CONVERSATION ============ -->
+  <section class="sheet" id="conversation" aria-label="Mini conversation">
+    <p class="eyebrow"><span class="bar"></span>Put It Together</p>
+    <h2 class="section-title">See the Verbs in a Real Conversation</h2>
+
+    <div class="chat-window">
+      <div class="bubble a">Hola.</div>
+      <div class="bubble b">Hola.</div>
+      <div class="bubble a">¿Cómo estás?</div>
+      <div class="bubble b">Estoy muy bien.</div>
+      <div class="bubble a">¿De dónde eres?</div>
+      <div class="bubble b">Soy de Canadá.</div>
+      <div class="bubble a">¿Dónde vives?</div>
+      <div class="bubble b">Vivo en Toronto.</div>
+      <div class="bubble a">¿Qué haces?</div>
+      <div class="bubble b">Trabajo en un hospital.</div>
+      <div class="bubble a">¿Te gusta tu trabajo?</div>
+      <div class="bubble b">Sí, me gusta mucho.</div>
+      <div class="bubble a">¿Por qué aprendes español?</div>
+      <div class="bubble b">Porque quiero hablar con la familia de mi novia.</div>
+    </div>
+
+    <div class="verbs-used">
+      <p class="verb-block-label">Verbs You Just Used</p>
+      <div class="tag-row">
+        <span class="verb-tag">estar</span>
+        <span class="verb-tag">ser</span>
+        <span class="verb-tag">vivir</span>
+        <span class="verb-tag">hacer</span>
+        <span class="verb-tag">trabajar</span>
+        <span class="verb-tag">gustar</span>
+        <span class="verb-tag">querer</span>
+        <span class="verb-tag">hablar</span>
+      </div>
+    </div>
+
+    <div class="callout">Read the conversation aloud twice. Then change the answers and make the conversation about you.</div>
+    <div class="sheet-footer">
+      <span>YOU EN ESPAÑOL® | Your Conversation Verb Starter Kit</span>
+      <span class="page-num" data-page="19"></span>
+    </div>
+  </section>
+
+  <!-- ============ DAILY SPEAKING CHALLENGE ============ -->
+  <section class="sheet" id="challenge" aria-label="Daily speaking challenge">
+    <p class="eyebrow"><span class="bar"></span>Practice</p>
+    <h2 class="section-title">Daily Speaking Challenge</h2>
+    <p class="lead-text" style="max-width:60ch; color:var(--text-gray); font-weight:600;">Answer these questions without translating word by word.</p>
+
+    <div class="challenge-list">
+      <div class="challenge-item">
+        <svg class="icon"><use href="#icon-target"/></svg>
+        <div class="challenge-text">
+          <p class="es-line">¿Cómo estás?</p>
+          <p class="en-line">How are you?</p>
+        </div>
+      </div>
+      <div class="challenge-item">
+        <svg class="icon"><use href="#icon-target"/></svg>
+        <div class="challenge-text">
+          <p class="es-line">¿Qué haces?</p>
+          <p class="en-line">What do you do?</p>
+        </div>
+      </div>
+      <div class="challenge-item">
+        <svg class="icon"><use href="#icon-target"/></svg>
+        <div class="challenge-text">
+          <p class="es-line">¿Dónde vives?</p>
+          <p class="en-line">Where do you live?</p>
+        </div>
+      </div>
+      <div class="challenge-item">
+        <svg class="icon"><use href="#icon-target"/></svg>
+        <div class="challenge-text">
+          <p class="es-line">¿Qué te gusta hacer?</p>
+          <p class="en-line">What do you like to do?</p>
+        </div>
+      </div>
+      <div class="challenge-item">
+        <svg class="icon"><use href="#icon-target"/></svg>
+        <div class="challenge-text">
+          <p class="es-line">¿Qué quieres aprender?</p>
+          <p class="en-line">What do you want to learn?</p>
+        </div>
+      </div>
+      <div class="challenge-item">
+        <svg class="icon"><use href="#icon-target"/></svg>
+        <div class="challenge-text">
+          <p class="es-line">¿Adónde vas hoy?</p>
+          <p class="en-line">Where are you going today?</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="lead-text" style="margin-top:26px;">
+      <p>Repeat the questions for one week.</p>
+      <p>Try to give a slightly different answer every day.</p>
+      <p>You don't need perfect answers. You need answers that you can say with confidence.</p>
+    </div>
+    <div class="sheet-footer">
+      <span>YOU EN ESPAÑOL® | Your Conversation Verb Starter Kit</span>
+      <span class="page-num" data-page="20"></span>
+    </div>
+  </section>
+
+  <!-- ============ 7-DAY TRACKER ============ -->
+  <section class="sheet" id="tracker" aria-label="7-day speaking tracker">
+    <p class="eyebrow"><span class="bar"></span><svg class="icon" style="width:16px;height:16px;"><use href="#icon-calendar"/></svg>Track Your Progress</p>
+    <h2 class="section-title">Your 7-Day Speaking Tracker</h2>
+
+    <table class="tracker-table">
+      <thead>
+        <tr>
+          <th scope="col">Day</th>
+          <th scope="col">I answered aloud</th>
+          <th scope="col">I created a new sentence</th>
+          <th scope="col">I spoke without reading</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Day 1</td><td><button type="button" class="checkbox" role="checkbox" aria-checked="false" aria-label="Day 1 — I answered aloud" data-key="tracker-day1-aloud"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></button></td><td><button type="button" class="checkbox" role="checkbox" aria-checked="false" aria-label="Day 1 — I created a new sentence" data-key="tracker-day1-sentence"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></button></td><td><button type="button" class="checkbox" role="checkbox" aria-checked="false" aria-label="Day 1 — I spoke without reading" data-key="tracker-day1-spoke"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></button></td></tr>
+        <tr><td>Day 2</td><td><button type="button" class="checkbox" role="checkbox" aria-checked="false" aria-label="Day 2 — I answered aloud" data-key="tracker-day2-aloud"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></button></td><td><button type="button" class="checkbox" role="checkbox" aria-checked="false" aria-label="Day 2 — I created a new sentence" data-key="tracker-day2-sentence"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></button></td><td><button type="button" class="checkbox" role="checkbox" aria-checked="false" aria-label="Day 2 — I spoke without reading" data-key="tracker-day2-spoke"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></button></td></tr>
+        <tr><td>Day 3</td><td><button type="button" class="checkbox" role="checkbox" aria-checked="false" aria-label="Day 3 — I answered aloud" data-key="tracker-day3-aloud"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></button></td><td><button type="button" class="checkbox" role="checkbox" aria-checked="false" aria-label="Day 3 — I created a new sentence" data-key="tracker-day3-sentence"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></button></td><td><button type="button" class="checkbox" role="checkbox" aria-checked="false" aria-label="Day 3 — I spoke without reading" data-key="tracker-day3-spoke"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></button></td></tr>
+        <tr><td>Day 4</td><td><button type="button" class="checkbox" role="checkbox" aria-checked="false" aria-label="Day 4 — I answered aloud" data-key="tracker-day4-aloud"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></button></td><td><button type="button" class="checkbox" role="checkbox" aria-checked="false" aria-label="Day 4 — I created a new sentence" data-key="tracker-day4-sentence"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></button></td><td><button type="button" class="checkbox" role="checkbox" aria-checked="false" aria-label="Day 4 — I spoke without reading" data-key="tracker-day4-spoke"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></button></td></tr>
+        <tr><td>Day 5</td><td><button type="button" class="checkbox" role="checkbox" aria-checked="false" aria-label="Day 5 — I answered aloud" data-key="tracker-day5-aloud"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></button></td><td><button type="button" class="checkbox" role="checkbox" aria-checked="false" aria-label="Day 5 — I created a new sentence" data-key="tracker-day5-sentence"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></button></td><td><button type="button" class="checkbox" role="checkbox" aria-checked="false" aria-label="Day 5 — I spoke without reading" data-key="tracker-day5-spoke"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></button></td></tr>
+        <tr><td>Day 6</td><td><button type="button" class="checkbox" role="checkbox" aria-checked="false" aria-label="Day 6 — I answered aloud" data-key="tracker-day6-aloud"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></button></td><td><button type="button" class="checkbox" role="checkbox" aria-checked="false" aria-label="Day 6 — I created a new sentence" data-key="tracker-day6-sentence"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></button></td><td><button type="button" class="checkbox" role="checkbox" aria-checked="false" aria-label="Day 6 — I spoke without reading" data-key="tracker-day6-spoke"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></button></td></tr>
+        <tr><td>Day 7</td><td><button type="button" class="checkbox" role="checkbox" aria-checked="false" aria-label="Day 7 — I answered aloud" data-key="tracker-day7-aloud"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></button></td><td><button type="button" class="checkbox" role="checkbox" aria-checked="false" aria-label="Day 7 — I created a new sentence" data-key="tracker-day7-sentence"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></button></td><td><button type="button" class="checkbox" role="checkbox" aria-checked="false" aria-label="Day 7 — I spoke without reading" data-key="tracker-day7-spoke"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></button></td></tr>
+      </tbody>
+    </table>
+
+    <p class="autosave-note">Your checkmarks and answers save automatically in this browser, so you can close this page and pick up where you left off.</p>
+    <div class="reflection">
+      <h3>End-of-Week Reflection</h3>
+      <div class="reflection-item">
+        <p class="reflection-q">Which verb was easiest for you?</p>
+        <div class="reflection-line" contenteditable="true" data-key="reflection-easiest"></div>
+      </div>
+      <div class="reflection-item">
+        <p class="reflection-q">Which verb do you need to practice again?</p>
+        <div class="reflection-line" contenteditable="true" data-key="reflection-practice"></div>
+      </div>
+      <div class="reflection-item">
+        <p class="reflection-q">Which sentence can you now say without thinking too much?</p>
+        <div class="reflection-line" contenteditable="true" data-key="reflection-sentence"></div>
+      </div>
+    </div>
+    <div class="sheet-footer">
+      <span>YOU EN ESPAÑOL® | Your Conversation Verb Starter Kit</span>
+      <span class="page-num" data-page="21"></span>
+    </div>
+  </section>
+
+  <!-- ============ ONE LAST TIP ============ -->
+  <section class="sheet" id="tip" aria-label="One last tip">
+    <p class="eyebrow"><span class="bar"></span><svg class="icon" style="width:16px;height:16px;"><use href="#icon-bulb"/></svg>One Last Tip</p>
+    <h2 class="section-title">One Last Tip</h2>
+    <div class="lead-text">
+      <p>Don't try to learn more words every day.</p>
+      <p>Learn to use the words you already know.</p>
+      <p>Fluency is not only about knowing a lot of vocabulary.</p>
+      <p>It is also about accessing useful words quickly when you need them.</p>
+      <p>That comes from repetition, personal examples and real conversations.</p>
+    </div>
+    <div class="callout">Don't collect Spanish. Use it.</div>
+    <div class="sheet-footer">
+      <span>YOU EN ESPAÑOL® | Your Conversation Verb Starter Kit</span>
+      <span class="page-num" data-page="22"></span>
+    </div>
+  </section>
+
+  <!-- ============ FINAL PAGE ============ -->
+  <section class="sheet" id="final" aria-label="Closing page">
+    <p class="eyebrow"><span class="bar"></span>Keep Going</p>
+    <h2 class="section-title">You Have the Verbs. Now Start Using Them.</h2>
+    <div class="lead-text">
+      <p>These 15 verbs give you the foundation for dozens of everyday conversations.</p>
+      <p>You can already use them to talk about:</p>
+    </div>
+
+    <ul class="talk-about-list">
+      <li>who you are</li>
+      <li>where you live</li>
+      <li>what you do</li>
+      <li>what you like</li>
+      <li>what you want</li>
+      <li>what you need</li>
+      <li>where you are going</li>
+    </ul>
+
+    <div class="lead-text" style="margin-top:22px;">
+      <p>The next step is not to memorize more isolated grammar.</p>
+      <p>The next step is to use these verbs in real situations until they start feeling natural.</p>
+    </div>
+
+    <div class="cta-box">
+      <p>Check your inbox for more practical Spanish lessons, conversation tips and resources that will help you use Spanish in real life.</p>
+      <!-- 👇 REPLACE "TU-LINK-AQUI" WITH YOUR WEBSITE URL, e.g. https://youenespanol.com -->
+      <a class="cta-button" href="TU-LINK-AQUI" target="_blank" rel="noopener noreferrer">Keep Learning With YOU EN ESPAÑOL®</a>
+    </div>
+
+    <div class="final-signature">
+      <div>Lorena</div>
+      <div class="brand-line">YOU EN ESPAÑOL®</div>
+    </div>
+
+    <p class="closing-line">We don't teach you to repeat Spanish. We help you build a version of yourself that can communicate in Spanish.</p>
+
+    <div class="sheet-footer">
+      <span>YOU EN ESPAÑOL® | Your Conversation Verb Starter Kit</span>
+      <span class="page-num" data-page="23"></span>
+    </div>
+  </section>
+
+</main>
+
+<script>
+  // Print / Download PDF
+  document.getElementById('printBtn').addEventListener('click', function(){
+    window.print();
+  });
+
+  // Mobile menu toggle
+  var menuToggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  menuToggle.addEventListener('click', function(){
+    var isOpen = navLinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if (e.target.tagName === 'A' && e.target.id !== 'resetBtnMobile'){
+      navLinks.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  // ============ SAVE PROGRESS IN THIS BROWSER ============
+  // Everything below uses localStorage only. Nothing is sent anywhere —
+  // answers and checkmarks stay on this device, in this browser.
+  (function(){
+    var STORAGE_PREFIX = 'yee-verb-kit:';
+    var storageAvailable = true;
+    try {
+      var testKey = STORAGE_PREFIX + '__test__';
+      localStorage.setItem(testKey, '1');
+      localStorage.removeItem(testKey);
+    } catch (e){
+      storageAvailable = false;
+    }
+
+    function saveValue(key, value){
+      if (!storageAvailable) return;
+      try { localStorage.setItem(STORAGE_PREFIX + key, value); } catch (e){ /* ignore quota errors */ }
+    }
+    function readValue(key){
+      if (!storageAvailable) return null;
+      try { return localStorage.getItem(STORAGE_PREFIX + key); } catch (e){ return null; }
+    }
+    function debounce(fn, wait){
+      var t;
+      return function(){
+        var args = arguments, ctx = this;
+        clearTimeout(t);
+        t = setTimeout(function(){ fn.apply(ctx, args); }, wait);
+      };
+    }
+
+    function restoreAll(){
+      // Checkboxes
+      document.querySelectorAll('button.checkbox[data-key]').forEach(function(cb){
+        var saved = readValue(cb.dataset.key);
+        if (saved === '1'){
+          cb.classList.add('checked');
+          cb.setAttribute('aria-checked', 'true');
+        }
+      });
+      // Fill-in-the-blank fields (verb "Your Turn" lines + reflection lines)
+      document.querySelectorAll('[contenteditable][data-key]').forEach(function(field){
+        var saved = readValue(field.dataset.key);
+        if (saved !== null){
+          field.textContent = saved;
+        }
+      });
+    }
+
+    // Checkbox click handling
+    document.querySelectorAll('button.checkbox[data-key]').forEach(function(cb){
+      cb.addEventListener('click', function(){
+        var nowChecked = !cb.classList.contains('checked');
+        cb.classList.toggle('checked', nowChecked);
+        cb.setAttribute('aria-checked', nowChecked ? 'true' : 'false');
+        saveValue(cb.dataset.key, nowChecked ? '1' : '0');
+      });
+    });
+
+    // Fill-in field input handling (debounced so we're not writing on every keystroke)
+    document.querySelectorAll('[contenteditable][data-key]').forEach(function(field){
+      field.addEventListener('input', debounce(function(){
+        saveValue(field.dataset.key, field.textContent);
+      }, 350));
+    });
+
+    // Reset controls (desktop nav button + mobile menu link)
+    function resetProgress(){
+      var confirmed = window.confirm('Clear all your saved answers and checkmarks in this browser? This can\'t be undone.');
+      if (!confirmed) return;
+      if (storageAvailable){
+        Object.keys(localStorage)
+          .filter(function(k){ return k.indexOf(STORAGE_PREFIX) === 0; })
+          .forEach(function(k){ localStorage.removeItem(k); });
+      }
+      location.reload();
+    }
+    var resetBtn = document.getElementById('resetBtn');
+    if (resetBtn) resetBtn.addEventListener('click', resetProgress);
+    var resetBtnMobile = document.getElementById('resetBtnMobile');
+    if (resetBtnMobile) resetBtnMobile.addEventListener('click', function(e){
+      e.preventDefault();
+      resetProgress();
+    });
+
+    restoreAll();
+  })();
+
+  // ============ VERB CARD VIEWER (one verb at a time + progress) ============
+  (function(){
+    var STORAGE_PREFIX = 'yee-verb-kit:';
+    var INDEX_KEY = STORAGE_PREFIX + 'verbs-current-index';
+
+    // The starting text authored for each verb's "Your Turn" field.
+    // Used to tell "untouched" from "the student actually answered this".
+    var verbDefaults = {
+      'verb-1-turn':'Soy', 'verb-2-turn':'Estoy', 'verb-3-turn':'Tengo',
+      'verb-4-turn':'Voy a', 'verb-5-turn':'', 'verb-6-turn':'Me gusta',
+      'verb-7-turn':'Puedo', 'verb-8-turn':'Quiero', 'verb-9-turn':'Vengo de',
+      'verb-10-turn':'Vivo en', 'verb-11-turn':'Hablo', 'verb-12-turn':'Normalmente como',
+      'verb-13-turn':'Normalmente bebo', 'verb-14-turn':'Trabajo', 'verb-15-turn':'Necesito'
+    };
+
+    var cards = Array.prototype.slice.call(document.querySelectorAll('.verb-card'));
+    var dots = Array.prototype.slice.call(document.querySelectorAll('.verb-dot'));
+    var prevBtn = document.getElementById('verbPrev');
+    var nextBtn = document.getElementById('verbNext');
+    var currentNumLabel = document.getElementById('verbCurrentNum');
+    var verbsGrid = document.getElementById('verbsGrid');
+
+    if (!cards.length || !dots.length || !prevBtn || !nextBtn) return;
+
+    function readLS(key){
+      try { return localStorage.getItem(key); } catch (e){ return null; }
+    }
+    function writeLS(key, value){
+      try { localStorage.setItem(key, value); } catch (e){ /* ignore quota errors */ }
+    }
+    function isCompleted(index){
+      var key = 'verb-' + (index + 1) + '-turn';
+      var saved = readLS(STORAGE_PREFIX + key);
+      if (saved === null) return false;
+      var trimmedSaved = saved.trim();
+      var trimmedDefault = (verbDefaults[key] || '').trim();
+      return trimmedSaved !== '' && trimmedSaved !== trimmedDefault;
+    }
+
+    var currentIndex = parseInt(readLS(INDEX_KEY), 10);
+    if (isNaN(currentIndex) || currentIndex < 0 || currentIndex > 14) currentIndex = 0;
+
+    function render(){
+      cards.forEach(function(card){
+        card.classList.toggle('active', parseInt(card.dataset.index, 10) === currentIndex);
+      });
+      dots.forEach(function(dot){
+        var idx = parseInt(dot.dataset.index, 10);
+        var isCurrent = idx === currentIndex;
+        dot.classList.toggle('current', isCurrent);
+        dot.classList.toggle('completed', !isCurrent && isCompleted(idx));
+        dot.setAttribute('aria-current', isCurrent ? 'true' : 'false');
+      });
+      if (currentNumLabel) currentNumLabel.textContent = currentIndex + 1;
+      prevBtn.disabled = (currentIndex === 0);
+      if (currentIndex === 14){
+        nextBtn.textContent = "You've reached verb 15 ✓";
+        nextBtn.disabled = true;
+      } else {
+        nextBtn.textContent = 'Next →';
+        nextBtn.disabled = false;
+      }
+      writeLS(INDEX_KEY, String(currentIndex));
+    }
+
+    function goTo(index){
+      currentIndex = Math.max(0, Math.min(14, index));
+      render();
+      if (verbsGrid) verbsGrid.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    prevBtn.addEventListener('click', function(){ goTo(currentIndex - 1); });
+    nextBtn.addEventListener('click', function(){ goTo(currentIndex + 1); });
+    dots.forEach(function(dot){
+      dot.addEventListener('click', function(){ goTo(parseInt(dot.dataset.index, 10)); });
+    });
+
+    // Refresh dot completion state shortly after the student edits a "Your Turn" field
+    document.querySelectorAll('[contenteditable][data-key^="verb-"]').forEach(function(field){
+      field.addEventListener('input', function(){
+        setTimeout(render, 400);
+      });
+    });
+
+    render();
+  })();
+</script>
+
+</body>
+</html>
